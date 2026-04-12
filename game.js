@@ -94,4 +94,17 @@ function draw() {
   ctx.fillText("Score: " + score, 10, 20);
 }
 
-update();
+update
+ctx.fillRect(plant.x, plant.y, 30, 30);
+drawPlant(plant.x, plant.y);
+function drawCat(x, y) {
+  ctx.fillStyle = "orange";
+  ctx.beginPath();
+  ctx.arc(x, y, 12, 0, Math.PI * 2);
+  ctx.fill();
+function drawCat(x, y) {
+  ctx.fillStyle = "orange";
+  ctx.beginPath();
+  ctx.arc(x, y, 12, 0, Math.PI * 2);
+  ctx.fill();
+}
