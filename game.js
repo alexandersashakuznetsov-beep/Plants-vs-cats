@@ -79,3 +79,33 @@ function loop(function loop() {
 
   requestAnimationFrame(loop);
 }
+function drawPlant(x, y) {
+  // stem
+  ctx.fillStyle = "green";
+  ctx.fillRect(x + 10, y + 10, 6, 20);
+
+  // leaves
+  ctx.fillStyle = "limegreen";
+  ctx.beginPath();
+  ctx.arc(x + 8, y + 10, 8, 0, Math.PI * 2);
+  ctx.fill();
+
+  ctx.beginPath();
+  ctx.arc(x + 18, y + 10, 8, 0, Math.PI * 2);
+  ctx.fill();
+}
+function drawPlant(x, y) {
+  // stem
+  ctx.fillStyle = "green";
+  ctx.fillRect(x + 10, y + 10, 6, 20);
+
+  // leaves
+  ctx.fillStyle = "limegreen";
+  ctx.beginPath();
+  ctx.arc(x + 8, y + 10, 8, 0, Math.PI * 2);
+  ctx.fill();
+
+  ctx.beginPath();
+  ctx.arc(x + 18, y + 10, 8, 0, Math.PI * 2);
+  ctx.fill();
+}
