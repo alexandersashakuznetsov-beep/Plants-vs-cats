@@ -1,4 +1,36 @@
-function loop() {
+function loop(function loop() {
+  // sky background
+  ctx.fillStyle = "lightblue";
+  ctx.fillRect(0, 0, 400, 400);
+
+  // draw plant
+  drawPlant(plant.x, plant.y);
+
+  // peas
+  for (let pea of peas) {
+    pea.x -= 5;
+    ctx.fillStyle = "lime";
+    ctx.beginPath();
+    ctx.arc(pea.x, pea.y, 6, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  // cats
+  for (let cat of cats) {
+    cat.x += 2;
+    ctx.fillStyle = "orange";
+    ctx.beginPath();
+    ctx.arc(cat.x, cat.y, 15, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  // score
+  ctx.fillStyle = "black";
+  ctx.font = "20px Arial";
+  ctx.fillText("Score: " + score, 10, 25);
+
+  requestAnimationFrame(loop);
+}) {
   ctx.clearRect(0, 0, 400, 400);
 
   // draw plant
