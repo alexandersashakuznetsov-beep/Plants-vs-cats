@@ -145,7 +145,7 @@ function loop() {
   // cats
   for (let i = cats.length - 1; i >= 0; i--) {
     let c = cats[i];
-    c.x += 1.97;
+    c.x += 0.5;
 
     drawCat(c.x, c.y);
 
